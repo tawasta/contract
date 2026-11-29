@@ -48,7 +48,8 @@ addon | version | maintainers | summary
 [fastapi_subscription_api](fastapi_subscription_api/) | 17.0.1.2.0 |  | FastApi-based endpoint for checking for an ongoing subscription
 [fastapi_subscription_api_check_for_overdue_invoices](fastapi_subscription_api_check_for_overdue_invoices/) | 17.0.1.0.0 |  | Optionally deny membership in the subscription API for contacts with overdue subscription invoices
 [only_one_subscription_in_cart](only_one_subscription_in_cart/) | 17.0.1.1.0 |  | Allow to have only one subscription in cart
-[partner_member_certificate_report](partner_member_certificate_report/) | 17.0.1.0.1 |  | Enables printing a certificate PDF for a partner, listing their ongoing subscriptions.
+[partner_member_certificate_report](partner_member_certificate_report/) | 17.0.1.1.0 |  | Enables printing a certificate PDF for a partner, listing their ongoing subscriptions.
+[partner_member_certificate_report_check_for_overdue_invoices](partner_member_certificate_report_check_for_overdue_invoices/) | 17.0.1.0.0 |  | Optionally deny printing the membership certificate from the portal for contacts with overdue subscription invoices
 [partner_overdue_subscription_invoices_field](partner_overdue_subscription_invoices_field/) | 17.0.1.0.0 |  | New computed field for easy programmatic access to partners with overdue subscription-related invoices
 [partner_subscribable_products_currently_in_progress](partner_subscribable_products_currently_in_progress/) | 17.0.1.0.0 |  | New computed field for easy programmatic access to the subscribable products a partner currently has in ongoing subscriptions
 [sale_subscription_employee_auto](sale_subscription_employee_auto/) | 17.0.1.0.0 |  | Luo hr.employee partnerin tiedoilla kun jäsenyys tulee voimaan.
