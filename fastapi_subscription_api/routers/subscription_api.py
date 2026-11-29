@@ -32,9 +32,8 @@ def subscription_status(
     member_name: Annotated[str | None, Query()] = None,
     member_email: Annotated[str | None, Query()] = None,
 ) -> dict:
-    # Check if
-    # - there is a a partner matching the membership ID.
-    # - the partner partner has ongoing subscriptions with a proper subscribable product
+    # The partner is matched by the membership ID; the membership rules are in
+    # res.partner._subscription_api_is_member().
     partner = (
         env["res.partner"]
         .sudo()
