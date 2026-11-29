@@ -9,8 +9,14 @@ Subscriptions: Partner Member Certificate Report
 * Adds a certificate report PDF for partners, containing
   the partner's active subscriptions.
 * Use case: members need a PDF proving that they have an ongoing membership,
-  no matter which one it is. In addition, some of the ongoing membership 
+  no matter which one it is. In addition, some of the ongoing membership
   products need to be listed on the PDF report.
+* The membership is based on the partner of the subscription line (from
+  module ``subscription_line_partner``), not the partner of the subscription,
+  to support the use case where someone else pays the subscription.
+* Portal users can only print their own certificate, and only when portal
+  printing is allowed for them. This also applies to Odoo's generic report
+  URL (``/report/pdf/...``), not only to the portal's print link.
 
 Configuration
 =============

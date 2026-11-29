@@ -27,7 +27,9 @@ class ResPartner(models.Model):
             .sudo()
             .search(
                 [
-                    ("sale_subscription_id.partner_id", "=", self.id),
+                    ("partner_id", "=", self.id),
+                    # Explicit, as a dotted many2one path ignores active_test.
+                    ("sale_subscription_id.active", "=", True),
                     ("sale_subscription_id.stage_id.type", "=", "in_progress"),
                     (
                         "product_id.product_tmpl_id",
@@ -49,7 +51,8 @@ class ResPartner(models.Model):
             .sudo()
             .search(
                 [
-                    ("sale_subscription_id.partner_id", "=", self.id),
+                    ("partner_id", "=", self.id),
+                    ("sale_subscription_id.active", "=", True),
                     ("sale_subscription_id.stage_id.type", "=", "in_progress"),
                 ]
             )
