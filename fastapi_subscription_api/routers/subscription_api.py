@@ -44,29 +44,11 @@ def subscription_status(
         )
     )
 
-    has_active_subscription = False
-    if partner:
-        active_subscription = (
-            env["sale.subscription"]
-            .sudo()
-            .search(
-                [
-                    ("partner_id", "=", partner.id),
-                    ("stage_id.type", "=", "in_progress"),
-                    (
-                        "sale_subscription_line_ids.product_id.subscription_api_check_count_as_active",
-                        "=",
-                        True,
-                    ),
-                ],
-                limit=1,
-            )
-        )
-        has_active_subscription = bool(active_subscription)
+    is_member = partner._subscription_api_is_member() if partner else False
 
     result = {
         "membership_id": membership_id,
-        "is_member": bool(has_active_subscription),
+        "is_member": is_member,
     }
 
     log_fastapi_call(

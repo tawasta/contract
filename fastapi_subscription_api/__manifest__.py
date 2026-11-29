@@ -21,7 +21,7 @@
 {
     "name": "Subscription API with FastAPI",
     "summary": "FastApi-based endpoint for checking for an ongoing subscription",
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.1.0",
     "website": "https://github.com/tawasta/contract",
     "author": "Futural",
     "license": "AGPL-3",

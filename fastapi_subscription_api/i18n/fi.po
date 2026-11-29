@@ -27,6 +27,11 @@ msgid "App"
 msgstr ""
 
 #. module: fastapi_subscription_api
+#: model:ir.model,name:fastapi_subscription_api.model_res_partner
+msgid "Contact"
+msgstr "Kontakti"
+
+#. module: fastapi_subscription_api
 #: model:ir.model,name:fastapi_subscription_api.model_fastapi_endpoint
 msgid "FastAPI Endpoint"
 msgstr ""
