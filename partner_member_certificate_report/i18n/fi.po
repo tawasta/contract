@@ -140,8 +140,14 @@ msgid "Membership Certificate"
 msgstr "Jäsenyystodistus"
 
 #. module: partner_member_certificate_report
+#: model:ir.model,name:partner_member_certificate_report.model_report_partner_member_certificate_report_member_certificate
+msgid "Membership Certificate Report"
+msgstr "Jäsenyystodistusraportti"
+
+#. module: partner_member_certificate_report
 #. odoo-python
 #: code:addons/partner_member_certificate_report/controllers/portal.py:0
+#: code:addons/partner_member_certificate_report/models/report_member_certificate.py:0
 #, python-format
 msgid "Membership certificate printing is not possible for your account."
 msgstr ""
@@ -174,6 +180,7 @@ msgstr ""
 #. module: partner_member_certificate_report
 #. odoo-python
 #: code:addons/partner_member_certificate_report/controllers/portal.py:0
+#: code:addons/partner_member_certificate_report/models/report_member_certificate.py:0
 #, python-format
 msgid "You can only print your own membership certificate."
 msgstr "Voit tulostaa vain oman jäsenyystodistuksesi."

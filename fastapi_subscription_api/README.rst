@@ -13,6 +13,9 @@ Subscription API with FastAPI
     Checking is done based on comparing supplied member ID against partner's ref field.
     Intended for situations where an external system verifies from Odoo if a specific
     person has an ongoing subscription or not.
+  * The check is done based on the partner of the subscription line 
+    (from module ``subscription_line_partner``), to support use case where someone 
+    else pays the subscription.
 
 Configuration
 =============
@@ -40,7 +43,6 @@ Known issues / Roadmap
 ======================
 * Consider supporting checking for different types of memberships separately
   of each other (e.g. student member, honorary member...).
-
 
 Credits
 =======

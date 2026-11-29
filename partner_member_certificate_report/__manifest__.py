@@ -22,7 +22,7 @@
     "name": "Subscriptions: Partner Member Certificate Report",
     "summary": "Enables printing a certificate PDF for a partner, listing "
     "their ongoing subscriptions. ",
-    "version": "17.0.1.0.1",
+    "version": "17.0.1.1.0",
     "category": "Partner Management",
     "website": "https://github.com/tawasta/contract",
     "author": "Futural",
