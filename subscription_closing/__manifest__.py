@@ -21,7 +21,7 @@
 {
     "name": "End subscription to a future date",
     "summary": "Allows ending subscription to a future date",
-    "version": "17.0.1.0.3",
+    "version": "17.0.1.0.4",
     "category": "Contract Management",
     "website": "https://github.com/tawasta/contract",
     "author": "Futural",

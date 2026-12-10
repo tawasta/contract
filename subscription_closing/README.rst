@@ -8,6 +8,10 @@ End subscription to a future date
 
 Allows ending subscription to a future date
 
+The close reason chosen when closing a subscription is kept when the
+subscription moves to the closed stage, both when it is closed immediately
+and when it is closed later on the end date.
+
 Configuration
 =============
 -
@@ -29,6 +33,7 @@ Contributors
 ------------
 
 * Jarmo Kortetjärvi <jarmo.kortetjarvi@futural.fi>
+* Timo Talvitie <timo.talvitie@futural.fi>
 
 Maintainer
 ----------
