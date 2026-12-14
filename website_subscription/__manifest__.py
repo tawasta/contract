@@ -21,7 +21,7 @@
 {
     "name": "Website Subscriptions",
     "summary": "Subscriptions in website portal",
-    "version": "17.0.1.3.0",
+    "version": "17.0.1.3.1",
     "category": "Contract",
     "website": "https://github.com/tawasta/contract",
     "author": "Futural",
