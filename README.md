@@ -86,7 +86,7 @@ addon | version | maintainers | summary
 [subscription_use_existing_subscription](subscription_use_existing_subscription/) | 17.0.1.0.1 |  | Add new subscription lines to existing subscription
 [subscription_user_default](subscription_user_default/) | 17.0.1.0.0 |  | Configurable Default or Core User for Sale Subscriptions
 [website_sale_hide_subscribable_products](website_sale_hide_subscribable_products/) | 17.0.1.0.0 |  | Hide subscribable products from the shop
-[website_subscription](website_subscription/) | 17.0.1.3.0 |  | Subscriptions in website portal
+[website_subscription](website_subscription/) | 17.0.1.3.1 |  | Subscriptions in website portal
 [website_subscription_customer_reference](website_subscription_customer_reference/) | 17.0.1.0.0 |  | Show and edit the customer reference of a subscription in the portal
 [website_subscription_edit](website_subscription_edit/) | 17.0.1.0.0 |  | Allows editings subscriptions from user portal
 [website_subscription_partner_edit](website_subscription_partner_edit/) | 17.0.1.1.0 |  | Website subscription edit partner

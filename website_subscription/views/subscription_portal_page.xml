@@ -28,7 +28,8 @@
     <template id="portal_subscription_line_data" name="Subscription line data">
         <tr class="bg-200 font-weight-bold o_line_section">
             <td name="td_product" class="d-none">
-                <span t-field="line.product_id.name" />
+                <!-- Read as sudo to avoid unpublished products giving an access rights error -->
+                <span t-field="line.product_id.sudo().name" />
             </td>
             <td name="td_name">
                 <span t-field="line.name" />
